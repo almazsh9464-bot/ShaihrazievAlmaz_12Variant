@@ -1,0 +1,36 @@
+{
+    "by_type": {
+        "IN": 9,
+        "OUT": 12,
+        "TRANSFER": 3
+    },
+    "by_zone": {
+        "Zone A": 9,
+        "Zone B": 5,
+        "Zone C": 7,
+        "Cold Storage": 3
+    },
+    "stock": {
+        "SKU-101": 130,
+        "SKU-102": 80,
+        "SKU-103": 15,
+        "SKU-104": 90,
+        "SKU-105": 15,
+        "SKU-106": 120,
+        "SKU-107": 55,
+        "SKU-108": 110
+    },
+    "top_received": [
+        {
+            "product_sku": "SKU-105",
+            "product_name": "Titan Cable Spool 50m",
+            "total": 6160.0
+        }
+    ],
+    "most_operations": {
+        "Shelby": 4
+    },
+    "top_outgoing": {
+        "Donn": 3200.0
+    }
+}
